@@ -1,0 +1,20 @@
+{
+    "title": "Python: Complex Numbers",
+    "slug": "python-complex-numbers",
+    "description": "Introduction to Python's complex number type. Covers creating complex numbers using the complex() function and j notation, and accessing real and imaginary parts with .real and .imag attributes.",
+    "authors": [
+        "chris-cooling"
+    ],
+    "tags": [
+        "python"
+    ],
+    "duration": 4,
+    "prerequisites": [
+        "programming-integers-and-floats",
+        "maths-complex-numbers",
+        "python-print"
+    ],
+    "related": [
+        "python-complex-number-arithmetic"
+    ]
+}

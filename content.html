@@ -1,0 +1,44 @@
+
+<p>Python has built-in support for complex numbers through the <code>complex</code> type. This lets you work with complex numbers directly in your code.</p>
+
+<h2>Creating Complex Numbers</h2>
+
+<p>There are two ways to create complex numbers in Python:</p>
+
+<h3>Using the <code>complex()</code> Function</h3>
+
+<p>Pass the real and imaginary parts as arguments:</p>
+
+<py-cell>c1 = complex(1, 2)      # 1 + 2i
+c2 = complex(0, 5)      # 5i
+c3 = complex(3, 0)      # 3 (same as the number 3, but as complex)
+
+print(c1)
+print(c2)
+print(c3)</py-cell>
+
+<h3>Using the j Notation</h3>
+
+<p>In Python, <code>j</code> (not i) represents the imaginary unit. You can write complex numbers directly using this notation:</p>
+
+<py-cell>c1 = 1.1 + 2j     # 1.1 + 2i
+c2 = 5j          # 5i (purely imaginary)
+c3 = 3           # Real number (can be treated as 3 + 0j)
+
+print(c1)
+print(c2)</py-cell>
+
+<p>Note that <code>j</code> is used instead of <code>i</code> for historical reasons (originally to avoid confusion with the variable <code>i</code> in some programming contexts).</p>
+
+<h2>Accessing Real and Imaginary Parts</h2>
+
+<p>You can access the real and imaginary parts of a complex number using the <code>.real</code> and <code>.imag</code> attributes:</p>
+
+<py-cell>c = 3 + 4j
+
+print(c.real)
+print(c.imag)</py-cell>
+
+<h2>Using Complex Numbers</h2>
+
+<p>Once created, complex numbers can be used in arithmetic operations, passed to functions, and stored in variables just like any other numeric type.</p>
