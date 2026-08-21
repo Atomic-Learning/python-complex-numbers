@@ -35,7 +35,7 @@ Note that `j` is used instead of `i` for historical reasons (originally to avoid
 
 # Accessing Real and Imaginary Parts
 
-You can access the real and imaginary parts of a complex number using the `.real`{.python} and `.imag`{.python} attributes:
+You can access the real and imaginary parts of a complex number using the `real`{.python} and `imag`{.python} properties:
 
 ```py-cell
 c = 3 + 4j

@@ -12,7 +12,8 @@
     "prerequisites": [
         "programming-integers-and-floats",
         "maths-complex-numbers",
-        "python-print"
+        "python-print",
+        "python-properties"
     ],
     "related": [
         "python-complex-number-arithmetic"
